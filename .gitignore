@@ -1,0 +1,16 @@
+# 运行时数据（个人剪贴板记录）
+data/
+dist/data/
+*.log
+
+# 构建产物与依赖缓存
+tauri/src-tauri/target/
+tauri/_test/
+tauri/_scroll*/
+
+# WorkBuddy 本地项目数据
+.workbuddy/
+
+tauri/src-tauri/gen/
+_upload/
+_upload_test/

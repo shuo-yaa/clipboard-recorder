@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>剪切板记录器</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <div id="topbar">
+    <div id="searchbox">
+      <input id="search" type="text" placeholder="搜索记录…" autocomplete="off" spellcheck="false">
+      <button id="clear-search" class="clear-btn" type="button" tabindex="-1" aria-label="清除搜索" hidden>×</button>
+    </div>
+    <button id="pin-btn" class="flat-btn" type="button">置顶</button>
+  </div>
+  <div class="hline"></div>
+  <div id="list-area">
+    <div id="list-wrap">
+      <div id="track"><div id="cards"></div></div>
+    </div>
+    <div id="empty" hidden></div>
+  </div>
+  <div class="hline"></div>
+  <div id="foot">
+    <span id="status"></span>
+    <div id="foot-actions">
+      <button id="settings-btn" class="flat-btn" type="button">设置</button>
+      <button id="clear-btn" class="flat-btn danger" type="button">清空</button>
+    </div>
+  </div>
+  <div id="ctxmenu" hidden></div>
+  <div id="modal-mask" hidden>
+    <div id="modal" role="dialog" aria-modal="true" tabindex="-1"></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
